@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Лучший покер в Кыргызстане</title>
+
+  <meta
+    name="description"
+    content="Надёжный покер-рум с лучшими бонусами, живыми игроками и быстрым входом."
+  >
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;
+      n=f.fbq=function(){
+        n.callMethod ?
+          n.callMethod.apply(n,arguments) :
+          n.queue.push(arguments)
+      };
+      if(!f._fbq)f._fbq=n;
+      n.push=n;
+      n.loaded=!0;
+      n.version='2.0';
+      n.queue=[];
+      t=b.createElement(e);
+      t.async=!0;
+      t.src=v;
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)
+    }(
+      window,
+      document,
+      'script',
+      'https://connect.facebook.net/en_US/fbevents.js'
+    );
+
+    fbq('init', '1399310622039113');
+    fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img
+      height="1"
+      width="1"
+      style="display:none"
+      src="https://www.facebook.com/tr?id=1399310622039113&ev=PageView&noscript=1"
+      alt=""
+    >
+  </noscript>
+
+  <style>
+    :root {
+      --bg: #050806;
+      --green: #0d6b45;
+      --green-light: #19a56c;
+      --white: #f7faf8;
+      --muted: #9ba8a0;
+      --gold: #d3af67;
+      --red: #d84747;
+    }
+
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      background:
+        radial-gradient(
+          circle at 75% 30%,
+          rgba(17, 122, 79, .17),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 20% 100%,
+          rgba(211, 175, 103, .05),
+          transparent 30%
+        ),
+        var(--bg);
+
+      color: var(--white);
+    }
+
+    /* subtle premium grain */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+
+      opacity: .025;
+
+      background-image:
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E");
+    }
+
+    .page {
+      width: 100%;
+      min-height: 100vh;
+
+      display: flex;
+      align-items: center;
+
+      position: relative;
+
+      padding:
+        max(36px, env(safe-area-inset-top))
+        6vw
+        max(36px, env(safe-area-inset-bottom));
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(400px, .8fr);
+      align-items: center;
+
+      gap: 70px;
+    }
+
+    /* ====================================
+       CONTENT
+    ==================================== */
+
+    .content {
+      position: relative;
+      z-index: 5;
+
+      max-width: 750px;
+    }
+
+    h1 {
+      font-size: clamp(58px, 7.2vw, 112px);
+      line-height: .91;
+
+      font-weight: 800;
+      letter-spacing: -.065em;
+
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+
+      letter-spacing: -.045em;
+
+      color: #b8d6c7;
+    }
+
+    .description {
+      max-width: 610px;
+
+      margin-top: 30px;
+
+      color: var(--muted);
+
+      font-size: clamp(18px, 1.55vw, 22px);
+      line-height: 1.55;
+
+      letter-spacing: -.025em;
+    }
+
+    .cta {
+      position: relative;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+
+      min-height: 64px;
+
+      margin-top: 40px;
+      padding: 0 31px;
+
+      border-radius: 100px;
+
+      background: var(--white);
+      color: #08100c;
+
+      text-decoration: none;
+
+      font-size: 17px;
+      font-weight: 750;
+
+      letter-spacing: -.02em;
+
+      transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+    }
+
+    .cta svg {
+      width: 21px;
+      height: 21px;
+      flex-shrink: 0;
+    }
+
+    @media (hover:hover) {
+      .cta:hover {
+        transform: translateY(-3px);
+
+        background: #fff;
+
+        box-shadow:
+          0 15px 50px rgba(0, 0, 0, .35),
+          0 0 0 1px rgba(255, 255, 255, .08);
+      }
+    }
+
+    .cta:active {
+      transform: scale(.98);
+    }
+
+    /* ====================================
+       POKER VISUAL
+    ==================================== */
+
+    .visual {
+      position: relative;
+
+      height: 620px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .table-glow {
+      position: absolute;
+
+      width: 500px;
+      height: 500px;
+
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle,
+          rgba(20, 131, 85, .19),
+          rgba(7, 64, 42, .05) 50%,
+          transparent 70%
+        );
+
+      filter: blur(2px);
+    }
+
+    .poker-table {
+      position: absolute;
+
+      width: 450px;
+      height: 450px;
+
+      border-radius: 50%;
+
+      border: 1px solid rgba(255,255,255,.05);
+
+      background:
+        radial-gradient(
+          circle at 50% 45%,
+          #0e5539 0%,
+          #073c29 54%,
+          #06271c 75%,
+          #08100c 76%
+        );
+
+      box-shadow:
+        inset 0 0 80px rgba(0,0,0,.6),
+        0 40px 100px rgba(0,0,0,.4);
+
+      transform: perspective(800px) rotateX(60deg);
+    }
+
+    /* Cards */
+
+    .cards {
+      position: relative;
+
+      width: 330px;
+      height: 390px;
+
+      z-index: 3;
+
+      transform: translateY(-15px);
+    }
+
+    .card {
+      width: 190px;
+      height: 270px;
+
+      position: absolute;
+      top: 45px;
+      left: 70px;
+
+      border-radius: 18px;
+
+      background:
+        linear-gradient(
+          145deg,
+          #ffffff,
+          #eaece9
+        );
+
+      box-shadow:
+        0 30px 70px rgba(0,0,0,.55),
+        inset 0 0 0 1px rgba(0,0,0,.08);
+
+      color: #111;
+
+      padding: 18px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card:first-child {
+      transform:
+        translateX(-55px)
+        rotate(-13deg);
+    }
+
+    .card:last-child {
+      transform:
+        translateX(58px)
+        translateY(-13px)
+        rotate(10deg);
+    }
+
+    .card.red {
+      color: var(--red);
+    }
+
+    .card-value {
+      display: flex;
+      flex-direction: column;
+
+      font-family: Georgia, serif;
+
+      font-size: 37px;
+      line-height: .75;
+
+      font-weight: 700;
+    }
+
+    .card-symbol {
+      font-size: 29px;
+      line-height: 1;
+    }
+
+    .card-center {
+      align-self: center;
+
+      font-size: 74px;
+      line-height: 1;
+    }
+
+    .card-bottom {
+      align-self: flex-end;
+
+      transform: rotate(180deg);
+    }
+
+    /* Chips */
+
+    .chip {
+      position: absolute;
+
+      width: 76px;
+      height: 76px;
+
+      border-radius: 50%;
+
+      z-index: 6;
+
+      background:
+        repeating-conic-gradient(
+          #f3f3f0 0deg 12deg,
+          #171d19 12deg 45deg
+        );
+
+      border: 8px solid #151b17;
+
+      box-shadow:
+        0 15px 25px rgba(0,0,0,.45),
+        inset 0 0 0 3px rgba(255,255,255,.12);
+    }
+
+    .chip::after {
+      content: "";
+
+      position: absolute;
+      inset: 13px;
+
+      border-radius: 50%;
+
+      background: #151b17;
+
+      border: 2px solid rgba(255,255,255,.18);
+    }
+
+    .chip-1 {
+      right: 28px;
+      bottom: 90px;
+
+      transform: rotate(15deg);
+    }
+
+    .chip-2 {
+      right: 82px;
+      bottom: 45px;
+
+      transform: scale(.8);
+    }
+
+    .chip-3 {
+      left: 15px;
+      top: 100px;
+
+      transform: scale(.63) rotate(28deg);
+
+      opacity: .65;
+    }
+
+    .gold-chip {
+      width: 62px;
+      height: 62px;
+
+      right: 4px;
+      top: 90px;
+
+      border-color: #9b7838;
+
+      background:
+        repeating-conic-gradient(
+          #f3dfac 0deg 12deg,
+          #a47d36 12deg 45deg
+        );
+
+      opacity: .7;
+    }
+
+    .gold-chip::after {
+      background: #9b7838;
+    }
+
+    /* floating suit */
+
+    .suit {
+      position: absolute;
+
+      font-family: Georgia, serif;
+
+      color: rgba(255,255,255,.04);
+
+      user-select: none;
+
+      z-index: 1;
+    }
+
+    .suit-1 {
+      font-size: 130px;
+      right: -25px;
+      top: 0;
+
+      transform: rotate(14deg);
+    }
+
+    .suit-2 {
+      font-size: 110px;
+      left: 0;
+      bottom: 20px;
+
+      transform: rotate(-15deg);
+
+      color: rgba(215,71,71,.045);
+    }
+
+    /* ====================================
+       TABLET
+    ==================================== */
+
+    @media (max-width: 1050px) {
+      .container {
+        grid-template-columns: 1fr .75fr;
+        gap: 25px;
+      }
+
+      .visual {
+        transform: scale(.84);
+        transform-origin: center;
+      }
+    }
+
+    /* ====================================
+       MOBILE
+    ==================================== */
+
+    @media (max-width: 800px) {
+      .page {
+        min-height: auto;
+
+        display: block;
+
+        padding:
+          max(50px, env(safe-area-inset-top))
+          20px
+          max(35px, env(safe-area-inset-bottom));
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+
+        gap: 20px;
+      }
+
+      .content {
+        width: 100%;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: clamp(50px, 14vw, 78px);
+        line-height: .92;
+
+        letter-spacing: -.06em;
+      }
+
+      .description {
+        max-width: 480px;
+
+        margin: 23px auto 0;
+
+        font-size: 18px;
+        line-height: 1.5;
+      }
+
+      .cta {
+        width: min(100%, 390px);
+
+        min-height: 62px;
+
+        margin-top: 29px;
+
+        font-size: 17px;
+      }
+
+      .visual {
+        width: 100%;
+        height: 410px;
+
+        margin-top: -5px;
+
+        transform: scale(.8);
+      }
+
+      .poker-table {
+        width: 410px;
+        height: 410px;
+      }
+
+      .suit {
+        display: none;
+      }
+    }
+
+    /* ====================================
+       SMALL MOBILE
+    ==================================== */
+
+    @media (max-width: 430px) {
+      .page {
+        padding-left: 17px;
+        padding-right: 17px;
+      }
+
+      h1 {
+        font-size: clamp(46px, 14.5vw, 62px);
+      }
+
+      .description {
+        font-size: 17px;
+      }
+
+      .visual {
+        height: 355px;
+
+        margin-top: -15px;
+
+        transform: scale(.68);
+      }
+
+      .cta {
+        min-height: 60px;
+      }
+    }
+
+    @media (max-width: 350px) {
+      h1 {
+        font-size: 43px;
+      }
+
+      .visual {
+        transform: scale(.59);
+        height: 320px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+
+    <div class="container">
+
+      <section class="content">
+
+        <h1>
+          Лучший <em>покер</em><br>
+          в Кыргызстане
+        </h1>
+
+        <p class="description">
+          Надёжный покер-рум с лучшими бонусами, живыми игроками и быстрым входом.
+        </p>
+
+        <a
+          id="telegram-button"
+          class="cta"
+          href="https://t.me/+dm8CamG_BfljODEy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Перейти в Telegram
+
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M5 12h14M14 7l5 5-5 5"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+
+      </section>
+
+
+      <section
+        class="visual"
+        aria-hidden="true"
+      >
+
+        <div class="table-glow"></div>
+        <div class="poker-table"></div>
+
+        <div class="suit suit-1">♠</div>
+        <div class="suit suit-2">♥</div>
+
+
+        <div class="cards">
+
+          <!-- ACE -->
+          <div class="card">
+
+            <div class="card-value">
+              A
+              <span class="card-symbol">♠</span>
+            </div>
+
+            <div class="card-center">
+              ♠
+            </div>
+
+            <div class="card-value card-bottom">
+              A
+              <span class="card-symbol">♠</span>
+            </div>
+
+          </div>
+
+
+          <!-- KING -->
+          <div class="card red">
+
+            <div class="card-value">
+              K
+              <span class="card-symbol">♥</span>
+            </div>
+
+            <div class="card-center">
+              ♥
+            </div>
+
+            <div class="card-value card-bottom">
+              K
+              <span class="card-symbol">♥</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="chip chip-1"></div>
+        <div class="chip chip-2"></div>
+        <div class="chip chip-3"></div>
+        <div class="chip gold-chip"></div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+  <script>
+    const telegramButton =
+      document.getElementById('telegram-button');
+
+    telegramButton.addEventListener('click', function () {
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead');
+      }
+    });
+  </script>
+
+</body>
+</html>
